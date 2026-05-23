@@ -1,0 +1,17 @@
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\bin\Debug\PointofSaleSystem.exe.config
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\obj\Debug\Point of Sale System.vbprojResolveAssemblyReference.cache
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\obj\Debug\PointofSaleSystem.AdminDashboardForm.resources
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\obj\Debug\PointofSaleSystem.LoginForm.resources
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\obj\Debug\PointofSaleSystem.PosForm.resources
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\obj\Debug\PointofSaleSystem.ProductManagementForm.resources
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\obj\Debug\PointofSaleSystem.UserManagementForm.resources
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\obj\Debug\PointofSaleSystem.Resources.resources
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\obj\Debug\Point of Sale System.vbproj.GenerateResource.Cache
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\bin\Debug\PointofSaleSystem.exe
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\bin\Debug\PointofSaleSystem.pdb
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\bin\Debug\PointofSaleSystem.xml
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\bin\Debug\MySql.Data.dll
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\bin\Debug\MySql.Data.xml
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\obj\Debug\PointofSaleSystem.exe
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\obj\Debug\PointofSaleSystem.xml
+C:\Users\ACER\Documents\Visual Studio 2015\Projects\Point of Sale System\PointofSaleSystem\obj\Debug\PointofSaleSystem.pdb
